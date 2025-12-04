@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>evandro_opp_assiment1_2025_78791</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
+namespace OopAssignment.Domain
+{
+public abstract class Vehicle
+{
+public string Manufacturer { get; protected set; }
+public string Model { get; protected set; }
+public string BodyType { get; protected set; }
+public string RegistrationNumber { get; protected set; }
+
+protected Vehicle(string manufacturer, string model, string bodyType, string registrationNumber)
+

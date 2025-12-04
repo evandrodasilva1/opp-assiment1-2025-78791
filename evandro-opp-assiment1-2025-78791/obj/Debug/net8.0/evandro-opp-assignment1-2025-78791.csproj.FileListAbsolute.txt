@@ -1,0 +1,5 @@
+C:\Users\evand\source\repos\teste-13-11-2025\evandro-opp-assiment1-2025-78791\obj\Debug\net8.0\evandro-opp-assignment1-2025-78791.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\evand\source\repos\teste-13-11-2025\evandro-opp-assiment1-2025-78791\obj\Debug\net8.0\evandro-opp-assignment1-2025-78791.AssemblyInfoInputs.cache
+C:\Users\evand\source\repos\teste-13-11-2025\evandro-opp-assiment1-2025-78791\obj\Debug\net8.0\evandro-opp-assignment1-2025-78791.AssemblyInfo.cs
+C:\Users\evand\source\repos\teste-13-11-2025\evandro-opp-assiment1-2025-78791\obj\Debug\net8.0\evandro-opp-assignment1-2025-78791.csproj.CoreCompileInputs.cache
+C:\Users\evand\source\repos\teste-13-11-2025\evandro-opp-assiment1-2025-78791\obj\Debug\net8.0\evandro-opp-assignment1-2025-78791.sourcelink.json
